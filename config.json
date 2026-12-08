@@ -1,20 +1,17 @@
 {
   "SHOP": "Сказка",
-  "DOMAIN": "skazka-shop.onrender.com",
+  "DOMAIN": "skazka.marketpartners.ru",
   "SELLER": "Индивидуальный предприниматель Калятин Максим Дмитриевич",
   "SELLER_SHORT": "ИП Калятин М. Д.",
   "INN": "774300338874",
   "OGRNIP": "323774600553452",
   "TAX": "УСН, НДС не облагается",
-  "ADDRESS": "[ЗАПОЛНИТЬ: адрес для претензий и возвратов]",
-  "PHONE": "[ЗАПОЛНИТЬ: телефон]",
-  "EMAIL": "[ЗАПОЛНИТЬ: e-mail]",
+  "EMAIL": "romanvxvx@yandex.ru",
   "HOURS": "пн–пт, 10:00–19:00 (МСК)",
   "PRICE": "3780",
-  "DELIVERY": "СДЭК, до пункта выдачи или курьером",
+  "DELIVERY": "Ozon, до пункта выдачи",
   "DELIVERY_PRICE": "0",
   "DELIVERY_DAYS": "2–7 рабочих дней",
-  "WB_URL": "https://www.wildberries.ru/catalog/1888075294/detail.aspx",
   "PAYMENT_ENABLED": "false",
   "UPDATED": "08.12.2026"
 }

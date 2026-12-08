@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const msg = document.getElementById("pay-msg");
     msg.hidden = false;
     if (!PAYMENT_ENABLED) {
-      msg.innerHTML = "Онлайн-оплата картой сейчас подключается. Пока набор можно купить на <a href='{{WB_URL}}' target='_blank' rel='noopener'>Wildberries</a>.";
+      msg.innerHTML = "Онлайн-оплата картой сейчас подключается. По вопросам заказа пишите на <a href='mailto:{{EMAIL}}'>{{EMAIL}}</a>.";
       return;
     }
     // TODO: после подключения эквайринга — создать заказ и перейти на платёжную страницу Альфа-Банка
