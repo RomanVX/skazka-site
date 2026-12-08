@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+{{>head}}
+<title>Корзина и оформление заказа — {{SHOP}}</title>
+<meta name="robots" content="noindex">
+</head>
+<body>
+{{>header}}
+<main>
+<h1>Корзина</h1>
+<p id="cart-empty">Корзина пуста. <a href="/#product">Перейти к набору</a></p>
+<table id="cart" hidden>
+  <tr><th>Товар</th><th>Цена</th><th>Кол-во</th><th>Сумма</th><th></th></tr>
+  <tr><td id="c-name"></td><td id="c-price"></td><td><input id="c-qty" type="number" min="0" max="10" style="width:70px"></td><td id="c-sum"></td><td><button id="c-remove" type="button">Удалить</button></td></tr>
+  <tr><td colspan="3">Доставка ({{DELIVERY}})</td><td id="c-del" colspan="2"></td></tr>
+  <tr><th colspan="3">Итого к оплате</th><th id="c-total" colspan="2"></th></tr>
+</table>
+
+<form id="checkout" hidden>
+  <h2>Оформление заказа</h2>
+  <label for="f-name">Имя и фамилия получателя</label><input id="f-name" name="name" required autocomplete="name">
+  <label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" required autocomplete="tel">
+  <label for="f-email">E-mail (для кассового чека)</label><input id="f-email" name="email" type="email" required autocomplete="email">
+  <label for="f-addr">Город и адрес доставки или пункт выдачи</label><textarea id="f-addr" name="address" rows="2" required></textarea>
+  <label for="f-comment">Комментарий</label><textarea id="f-comment" name="comment" rows="2"></textarea>
+  <p>Способ оплаты: банковская карта (МИР, Visa, Mastercard) или СБП. Оплата проходит на защищённой странице банка; данные карты не передаются продавцу.</p>
+  <label><input type="checkbox" required> Мне исполнилось 18 лет</label>
+  <label><input type="checkbox" required> Я принимаю условия <a href="/oferta.html" target="_blank">публичной оферты</a> и <a href="/return.html" target="_blank">условия возврата</a></label>
+  <label><input type="checkbox" required> Я даю согласие на обработку персональных данных в соответствии с <a href="/privacy.html" target="_blank">политикой конфиденциальности</a></label>
+  <p><button type="submit">Перейти к оплате</button></p>
+  <p id="pay-msg" class="note" hidden></p>
+</form>
+</main>
+{{>footer}}
+</body>
+</html>

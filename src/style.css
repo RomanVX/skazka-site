@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#111;background:#fff}
+main,.top,.foot{max-width:960px;margin:0 auto;padding:16px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;border-bottom:1px solid #ddd}
+.top nav{display:flex;flex-wrap:wrap;gap:14px;flex:1}
+.logo{font-weight:700;font-size:20px;color:#111;text-decoration:none}
+.badge{border:1px solid #111;border-radius:50%;padding:4px 6px;font-size:12px;font-weight:700}
+a{color:#0645ad}
+h1{font-size:28px;margin:16px 0 8px}h2{font-size:22px;margin:32px 0 8px;border-top:1px solid #eee;padding-top:16px}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gallery img{width:100%;height:auto;background:#f4f4f4;border:1px solid #eee}
+.price{font-size:28px;font-weight:700;margin:8px 0}
+button,.btn{display:inline-block;background:#111;color:#fff;border:0;padding:12px 20px;font-size:16px;cursor:pointer;text-decoration:none}
+button:disabled{background:#999;cursor:not-allowed}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:left;vertical-align:top}
+label{display:block;margin:10px 0 4px}input,textarea,select{width:100%;padding:8px;font:inherit;border:1px solid #bbb}
+input[type=checkbox]{width:auto;margin-right:6px}
+.note{background:#f6f6f6;border-left:3px solid #111;padding:10px 14px}
+.reviews blockquote{margin:0 0 12px;padding:8px 12px;border-left:3px solid #ddd}
+.foot{border-top:1px solid #ddd;font-size:14px;color:#444;margin-top:40px}
+.age{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:9}
+.age[hidden]{display:none}
+.age-box{background:#fff;padding:24px;max-width:340px;text-align:center}
+.age-box a{display:block;margin-top:12px}
+@media(max-width:700px){.product{grid-template-columns:1fr}}
